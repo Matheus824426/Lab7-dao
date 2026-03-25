@@ -1,0 +1,7 @@
+clinicajdbc/model/Prontuario.class
+clinicajdbc/dao/ProntuarioDAO.class
+clinicajdbc/util/CriarTabelas.class
+clinicajdbc/Main.class
+clinicajdbc/model/Paciente.class
+clinicajdbc/dao/PacienteDAO.class
+clinicajdbc/util/Conexao.class

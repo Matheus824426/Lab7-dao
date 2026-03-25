@@ -1,0 +1,7 @@
+/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/Main.java
+/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/dao/PacienteDAO.java
+/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/dao/ProntuarioDAO.java
+/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/model/Paciente.java
+/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/model/Prontuario.java
+/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java
+/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/CriarTabelas.java

@@ -1,0 +1,73 @@
+[[33;1mWARNING[0m] Unable to find the root directory. Create a .mvn directory in the root directory or add the root="true" attribute on the root project's model to identify it.
+[[34;1mINFO[0m] Scanning for projects...
+[[34;1mINFO[0m] 
+[[34;1mINFO[0m] [1m-------------------------------------------------< [36;22matividade:lab6-jdbc[39;1m >--------------------------------------------------[0m
+[[34;1mINFO[0m] [1mBuilding lab6-jdbc 1.0[0m
+[[34;1mINFO[0m]   from pom.xml
+[[34;1mINFO[0m] [1m---------------------------------------------------------[ jar ]----------------------------------------------------------[0m
+[[34;1mINFO[0m] Loaded 22406 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[[34;1mINFO[0m] Loaded 74 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots-c1d4c55f9308e5ac18a4069bed41dca64d85c515.txt)
+[[33;1mWARNING[0m] Version not locked for default bindings plugins [maven-clean-plugin, maven-resources-plugin, maven-compiler-plugin], you should define versions in pluginManagement section of your pom.xml or parent
+[[34;1mINFO[0m] 
+[[34;1mINFO[0m] [1m--- [32;22mclean:3.4.0:clean[0m [1m(default-clean)[0m @ [36mlab6-jdbc[39;1m ---[0m
+[[34;1mINFO[0m] Deleting /workspaces/Lab7-dao/lab7_dao/target
+[[34;1mINFO[0m] 
+[[34;1mINFO[0m] [1m--- [32;22mresources:3.3.1:resources[0m [1m(default-resources)[0m @ [36mlab6-jdbc[39;1m ---[0m
+[[34;1mINFO[0m] Copying 1 resource from src/main/resources to target/classes
+[[34;1mINFO[0m] 
+[[34;1mINFO[0m] [1m--- [32;22mcompiler:3.13.0:compile[0m [1m(default-compile)[0m @ [36mlab6-jdbc[39;1m ---[0m
+[[34;1mINFO[0m] Recompiling the module because of [1mchanged source code[m.
+[[34;1mINFO[0m] Compiling 7 source files with javac [debug target 17] to target/classes
+[[34;1mINFO[0m] -------------------------------------------------------------
+[[33;1mWARNING[0m] COMPILATION WARNING : 
+[[34;1mINFO[0m] -------------------------------------------------------------
+[[33;1mWARNING[0m] location of system modules is not set in conjunction with -source 17
+  not setting the location of system modules may lead to class files that cannot run on JDK 17
+    --release 17 is recommended instead of -source 17 -target 17 because it sets the location of system modules automatically
+[[34;1mINFO[0m] 1 warning
+[[34;1mINFO[0m] -------------------------------------------------------------
+[[34;1mINFO[0m] -------------------------------------------------------------
+[[31;1mERROR[0m] COMPILATION ERROR : 
+[[34;1mINFO[0m] -------------------------------------------------------------
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[11,27] unclosed string literal
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[13,16] not a statement
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[14,1] illegal start of expression
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[14,16] not a statement
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[15,1] illegal start of expression
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[15,16] not a statement
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[17,1] illegal start of expression
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[24,2] unclosed string literal
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[25,43] <identifier> expected
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[25,47] <identifier> expected
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[25,53] <identifier> expected
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[25,63] <identifier> expected
+[[31;1mERROR[0m] /workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[27,1] class, interface, enum, or record expected
+[[34;1mINFO[0m] 13 errors 
+[[34;1mINFO[0m] -------------------------------------------------------------
+[[34;1mINFO[0m] [1m--------------------------------------------------------------------------------------------------------------------------[0m
+[[34;1mINFO[0m] [31;1mBUILD FAILURE[0m
+[[34;1mINFO[0m] [1m--------------------------------------------------------------------------------------------------------------------------[0m
+[[34;1mINFO[0m] Total time:  2.048 s
+[[34;1mINFO[0m] Finished at: 2026-03-25T22:14:31Z
+[[34;1mINFO[0m] [1m--------------------------------------------------------------------------------------------------------------------------[0m
+[[31;1mERROR[0m] Failed to execute goal [32morg.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile[0m [1m(default-compile)[0m on project [36mlab6-jdbc[0m: [31;1mCompilation failure[0m: Compilation failure: [m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[11,27] unclosed string literal[m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[13,16] not a statement[m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[14,1] illegal start of expression[m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[14,16] not a statement[m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[15,1] illegal start of expression[m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[15,16] not a statement[m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[17,1] illegal start of expression[m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[24,2] unclosed string literal[m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[25,43] <identifier> expected[m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[25,47] <identifier> expected[m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[25,53] <identifier> expected[m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[25,63] <identifier> expected[m
+[[31;1mERROR[0m] [0m/workspaces/Lab7-dao/lab7_dao/src/main/java/clinicajdbc/util/Conexao.java:[27,1] class, interface, enum, or record expected[m
+[[31;1mERROR[0m] [0m-> [1m[Help 1][0m[m
+[[31;1mERROR[0m] 
+[[31;1mERROR[0m] To see the full stack trace of the errors, re-run Maven with the '[1m-e[0m' switch
+[[31;1mERROR[0m] Re-run Maven using the '[1m-X[0m' switch to enable verbose output
+[[31;1mERROR[0m] 
+[[31;1mERROR[0m] For more information about the errors and possible solutions, please read the following articles:
+[[31;1mERROR[0m] [1m[Help 1][0m http://cwiki.apache.org/confluence/display/MAVEN/CompilationFailureException
